@@ -1,11 +1,9 @@
-import { Image } from "expo-image";
 import { StyleSheet, Text, View } from "react-native";
 
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text>Edit src/app/index.tsx to edit this screen.</Text>
-      <Image source={require("../../assets/images/icon.png")} style = {{ width:200, height: 200, borderRadius: 20 }} />
+      <Text className="text-red-500 text-3xl bg-purple-50">Edit src/app/index.tsx to edit this screen.</Text>
     </View>
   );
 }
